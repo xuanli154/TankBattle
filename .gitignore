@@ -1,0 +1,21 @@
+# Java 编译产物
+bin/
+
+# Eclipse 项目文件
+.settings/
+.classpath
+.project
+
+# VSCode
+.vscode/
+
+# IDEA
+.idea/
+*.iml
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# 存档文件（可选，如果你想让玩家各自存档则不应忽略）
+# save/
